@@ -27,8 +27,8 @@ export const translations = {
       heading: 'About Me',
       title: '自己紹介',
       paragraphs: [
-        '現在、大学でAIを学び、エンタメ領域における業務自動化や研究開発プロジェクトに取り組んでいます。',
-        'Kaggle Expertとして継続的にアウトプットしつつ、学術・実務の両面からスキルを磨いています。',
+        '東京工科大学大学院でコンピュータサイエンスを専攻し、AIの研究を行っています。',
+        '研究と並行して、AIエンジニアとして開発業務に携わっています。',
       ],
     },
     sections: {
@@ -78,8 +78,8 @@ export const translations = {
       heading: 'About Me',
       title: 'Introduction',
       paragraphs: [
-        'I study AI at university and work on business automation and R&D projects in the entertainment domain.',
-        'As a Kaggle Expert, I keep shipping learnings while sharpening skills across research and practice.',
+        'I am a graduate student in Computer Science at Tokyo University of Technology, conducting research in AI.',
+        'Alongside my research, I work as an AI engineer on development projects.',
       ],
     },
     sections: {
